@@ -2,11 +2,11 @@
 
 ## My Name
 
-Write your name.
+Amit Saha
 
 ## What I Learned in Foundation Month
 
-Write at least three things you learned.
+
 
 ## Why I Selected Python
 
